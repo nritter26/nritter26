@@ -41,9 +41,11 @@ func main() {
 		Specialties: []string{
 			"Go (Golang) Backend & Distributed Systems",
 			"TypeScript Full-Stack & Event-Driven Architecture",
+			"Python Backend & AI Integrations"
 			"Bare-Metal DevSecOps & Self-Hosting Lab",
+			"Linux Kernel Driver Development"
 		},
-		CurrentlyBuilding: "Multi-Exchange Arbitrage Order Book Aggregator & Cloud Lab",
+		CurrentlyBuilding: "IoT - Server drive cooler tower powered by TinyGO MicroPython running on ESP32-C3",
 	}
 
 	fmt.Printf("%+v\n", mallarded)
