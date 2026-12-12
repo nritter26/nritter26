@@ -58,7 +58,7 @@ func main() {
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=go,ts,py,linux,docker,raspberrypi,gcp,&perline=11&theme=dark" alt="Tech stack"/>
+<img src="https://skillicons.dev/icons?i=go,ts,py,c,linux,docker,raspberrypi,gcp,&perline=11&theme=dark" alt="Tech stack"/>
 
 </div>
 
