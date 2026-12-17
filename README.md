@@ -42,12 +42,12 @@ func main() {
 			"Go (Golang) Backend & Distributed Systems",
 			"TypeScript Full-Stack & Event-Driven Architecture",
 			"Python Backend & AI Integrations",
-			"Zig low level escape hatch,
+			"Zig low level escape hatch",
 			"Bare-Metal DevSecOps & Self-Hosting Lab",
 			"Linux Kernel Driver Development"
 		},
-		CurrentlyBuilding: "Mallard-OS Embedded Go first OS built with TinyGo to support MCUs,
-							Notch8 heterogeneous cloud computing platform"
+		CurrentlyBuilding: "Mallard-OS Embedded Go first OS built with TinyGo to support MCUs",
+							"Notch8 heterogeneous cloud computing platform"
 	}
 
 	fmt.Printf("%+v\n", mallarded)
