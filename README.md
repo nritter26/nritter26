@@ -47,7 +47,7 @@ func main() {
 			"Linux Kernel Driver Development"
 		},
 		CurrentlyBuilding: "Mallard-OS Embedded Go first OS built with TinyGo to support MCUs",
-							"Notch8 heterogeneous cloud computing platform"
+		"Notch8 heterogeneous cloud computing platform"
 	}
 
 	fmt.Printf("%+v\n", mallarded)
@@ -60,7 +60,7 @@ func main() {
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=go,ts,py,c,linux,docker,raspberrypi,gcp,&perline=11&theme=dark" alt="Tech stack"/>
+<img src="https://skillicons.dev/icons?i=go,ts,py,zig,linux,docker,raspberrypi,gcp,&perline=11&theme=dark" alt="Tech stack"/>
 
 </div>
 
