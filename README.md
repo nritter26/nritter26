@@ -29,14 +29,14 @@ My interests sit across a few connected layers rather than one framework or lang
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🦆 Mallard-OS</h3>
+      <h3>Mallard-OS</h3>
       <sub>EMBEDDED SYSTEMS / OPERATING SYSTEMS</sub>
       <p>A modular, Go-first embedded OS built with TinyGo. Starting on the ESP32-S3, with a platform-independent design intended to grow across different MCU families.</p>
       <p><code>Go</code> <code>TinyGo</code> <code>ESP32-S3</code> <code>HAL</code></p>
       <a href="https://github.com/nritter26/mallard-os">Explore repository ↗</a>
     </td>
     <td width="50%" valign="top">
-      <h3>🧪 Scribbles Cloud</h3>
+      <h3>Scribbles Cloud</h3>
       <sub>BACKEND / COMPUTE ORCHESTRATION</sub>
       <p>A self-hosted ML job platform coordinating CPU and GPU workers, with scheduling, resource reservations, experiment tracking, and artifact storage.</p>
       <p><code>Python</code> <code>Go</code> <code>PostgreSQL</code> <code>CUDA</code> <code>MLflow</code></p>
@@ -45,14 +45,14 @@ My interests sit across a few connected layers rather than one framework or lang
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>⚡ Notch8</h3>
+      <h3>Notch8</h3>
       <sub>HETEROGENEOUS COMPUTING</sub>
       <p>An exploration of heterogeneous cloud computing: connecting different classes of machines and accelerators into a usable compute platform.</p>
       <p><code>Systems</code> <code>Scheduling</code> <code>Compute</code></p>
       <a href="https://github.com/nritter26/notch8">Explore repository ↗</a>
     </td>
     <td width="50%" valign="top">
-      <h3>🖥️ Scribbles Board</h3>
+      <h3>Scribbles Board</h3>
       <sub>DEVELOPER TOOLS / OPERATIONS UI</sub>
       <p>A lightweight control dashboard for the Scribbles ecosystem: jobs, workers, experiments, and artifacts in one place.</p>
       <p><code>Go</code> <code>HTMX</code> <code>PostgreSQL</code> <code>MLflow</code></p>
