@@ -43,9 +43,9 @@ I build across the stack: backend services, distributed workloads, Linux infrast
 
 A modular, Go-first embedded OS built with TinyGo. Starting on ESP32-S3, with a hardware abstraction approach intended to make it portable across MCU families.
 
-`Go` `TinyGo` `ESP32-S3` `HAL` `Kernel`
-
 [Repository ↗](https://github.com/nritter26/mallard-os)
+
+`Go` `TinyGo` `ESP32-S3` `HAL` `Kernel`
 
 </td>
 <td width="50%" valign="top">
