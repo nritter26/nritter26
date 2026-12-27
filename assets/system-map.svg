@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="250" viewBox="0 0 1200 250" role="img" aria-labelledby="title desc">
+  <title id="title">Engineering system map</title>
+  <desc id="desc">A five-layer map from hardware through operating systems, runtimes, services, and user-facing tools.</desc>
+  <defs>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#47F5D2"/><stop offset=".5" stop-color="#8B6CFF"/><stop offset="1" stop-color="#FF4FB8"/></linearGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#141A30"/><stop offset="1" stop-color="#0B1020"/></linearGradient>
+  </defs>
+  <rect width="1200" height="250" rx="18" fill="#080B16"/>
+  <path d="M72 56H1128" stroke="url(#line)" stroke-width="2" opacity=".75"/>
+  <g font-family="monospace">
+    <g transform="translate(28 75)">
+      <rect width="216" height="126" rx="12" fill="url(#panel)" stroke="#47F5D2" stroke-opacity=".7"/>
+      <text x="18" y="28" font-size="11" letter-spacing="2" fill="#47F5D2">01 / HARDWARE</text>
+      <text x="18" y="62" font-size="18" font-weight="bold" fill="#F2F4FA">MCUs · CPU · GPU</text>
+      <text x="18" y="91" font-size="12" fill="#AAB5CA">ESP32-S3 / compute nodes</text>
+    </g>
+    <g transform="translate(270 75)">
+      <rect width="216" height="126" rx="12" fill="url(#panel)" stroke="#47F5D2" stroke-opacity=".48"/>
+      <text x="18" y="28" font-size="11" letter-spacing="2" fill="#47F5D2">02 / PLATFORM</text>
+      <text x="18" y="62" font-size="18" font-weight="bold" fill="#F2F4FA">Linux · HAL</text>
+      <text x="18" y="91" font-size="12" fill="#AAB5CA">drivers / memory / processes</text>
+    </g>
+    <g transform="translate(512 75)">
+      <rect width="216" height="126" rx="12" fill="url(#panel)" stroke="#8B6CFF" stroke-opacity=".7"/>
+      <text x="18" y="28" font-size="11" letter-spacing="2" fill="#B59FFF">03 / RUNTIME</text>
+      <text x="18" y="62" font-size="18" font-weight="bold" fill="#F2F4FA">Go · Zig · TinyGo</text>
+      <text x="18" y="91" font-size="12" fill="#AAB5CA">concurrency / memory / I/O</text>
+    </g>
+    <g transform="translate(754 75)">
+      <rect width="216" height="126" rx="12" fill="url(#panel)" stroke="#FF4FB8" stroke-opacity=".62"/>
+      <text x="18" y="28" font-size="11" letter-spacing="2" fill="#FF78C7">04 / SERVICES</text>
+      <text x="18" y="62" font-size="18" font-weight="bold" fill="#F2F4FA">APIs · Workers</text>
+      <text x="18" y="91" font-size="12" fill="#AAB5CA">queues / storage / telemetry</text>
+    </g>
+    <g transform="translate(996 75)">
+      <rect width="176" height="126" rx="12" fill="url(#panel)" stroke="#FFB454" stroke-opacity=".7"/>
+      <text x="18" y="28" font-size="11" letter-spacing="2" fill="#FFB454">05 / TOOLS</text>
+      <text x="18" y="62" font-size="18" font-weight="bold" fill="#F2F4FA">Dashboards</text>
+      <text x="18" y="91" font-size="12" fill="#AAB5CA">control / visibility</text>
+    </g>
+  </g>
+  <g fill="none" stroke="url(#line)" stroke-width="2" opacity=".8">
+    <path d="M244 138H270M486 138H512M728 138H754M970 138H996"/>
+  </g>
+  <g fill="#F2F4FA"><path d="M263 132L270 138L263 144"/><path d="M505 132L512 138L505 144"/><path d="M747 132L754 138L747 144"/><path d="M989 132L996 138L989 144"/></g>
+  <text x="28" y="228" font-family="monospace" font-size="10" letter-spacing="2" fill="#73809E">A WORKING MAP OF THE LAYERS I LIKE TO BUILD, DEBUG, AND CONNECT.</text>
+</svg>

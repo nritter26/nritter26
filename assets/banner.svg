@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">Mallard Systems Lab</title>
+  <desc id="desc">A dark technical field-log banner with neon cyan and magenta signals and a stylized mallard silhouette.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#080B16"/>
+      <stop offset="0.58" stop-color="#101329"/>
+      <stop offset="1" stop-color="#171027"/>
+    </linearGradient>
+    <linearGradient id="signal" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#47F5D2"/>
+      <stop offset="0.52" stop-color="#8B6CFF"/>
+      <stop offset="1" stop-color="#FF4FB8"/>
+    </linearGradient>
+    <linearGradient id="duck" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#47F5D2"/>
+      <stop offset="1" stop-color="#8B6CFF"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="78%" cy="45%" r="52%">
+      <stop offset="0" stop-color="#8B6CFF" stop-opacity=".24"/>
+      <stop offset="1" stop-color="#8B6CFF" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#A6B5D6" stroke-opacity=".08" stroke-width="1"/>
+    </pattern>
+    <filter id="softGlow" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="7" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="360" rx="22" fill="url(#bg)"/>
+  <rect width="1200" height="360" rx="22" fill="url(#grid)"/>
+  <rect width="1200" height="360" rx="22" fill="url(#glow)"/>
+  <path d="M0 292H1200" stroke="#73809E" stroke-opacity=".22"/>
+  <path d="M0 300H1200" stroke="url(#signal)" stroke-opacity=".7" stroke-width="2"/>
+
+  <g font-family="monospace" fill="#8995B2" font-size="11" letter-spacing="2">
+    <text x="54" y="42">MALLARD SYSTEMS LAB</text>
+    <text x="1145" y="42" text-anchor="end">FIELD LOG / 001</text>
+    <text x="54" y="330">GO · ZIG · LINUX · TINYGO</text>
+    <text x="1145" y="330" text-anchor="end">BANGKOK, TH</text>
+  </g>
+
+  <g transform="translate(54 86)">
+    <rect x="0" y="0" width="5" height="150" rx="2.5" fill="url(#signal)"/>
+    <text x="28" y="22" fill="#47F5D2" font-family="monospace" font-size="13" letter-spacing="4">BUILDING BELOW THE SURFACE</text>
+    <text x="24" y="84" fill="#F2F4FA" font-family="Arial, Helvetica, sans-serif" font-size="64" font-weight="800" letter-spacing="-2">MALLARD</text>
+    <text x="27" y="132" fill="#F2F4FA" font-family="Arial, Helvetica, sans-serif" font-size="38" font-weight="300" letter-spacing="8">SYSTEMS</text>
+    <path d="M28 158H410" stroke="url(#signal)" stroke-width="2"/>
+    <text x="28" y="184" fill="#B6C0D6" font-family="monospace" font-size="13" letter-spacing="1">Backend / Embedded / Infrastructure</text>
+  </g>
+
+  <g transform="translate(735 50)">
+    <circle cx="205" cy="130" r="128" fill="none" stroke="#8B6CFF" stroke-opacity=".22" stroke-width="1"/>
+    <circle cx="205" cy="130" r="105" fill="none" stroke="#47F5D2" stroke-opacity=".26" stroke-dasharray="3 8"/>
+    <circle cx="205" cy="130" r="82" fill="#12172B" stroke="#FF4FB8" stroke-opacity=".28"/>
+    <path d="M102 205C106 165 121 132 150 112C167 100 185 92 206 92C234 92 254 103 267 123L326 130L350 144L324 158L269 160C256 185 234 201 206 205C178 210 143 208 102 205Z" fill="url(#duck)" opacity=".95" filter="url(#softGlow)"/>
+    <path d="M267 123L326 130L350 144L324 158L269 160" fill="#FFB454"/>
+    <path d="M267 123L326 130L350 144" fill="none" stroke="#FFE0A8" stroke-width="2" stroke-opacity=".7"/>
+    <circle cx="243" cy="121" r="5" fill="#080B16"/>
+    <circle cx="244" cy="120" r="1.7" fill="#F2F4FA"/>
+    <path d="M142 212C163 230 189 237 217 232" fill="none" stroke="#47F5D2" stroke-opacity=".8" stroke-width="3" stroke-linecap="round"/>
+    <path d="M95 249H342" stroke="url(#signal)" stroke-width="2" stroke-opacity=".7"/>
+    <g fill="#47F5D2" filter="url(#softGlow)"><circle cx="93" cy="249" r="3"/><circle cx="344" cy="249" r="3"/></g>
+  </g>
+
+  <g stroke="#A6B5D6" stroke-opacity=".34" fill="none">
+    <path d="M650 86H700V56H730"/>
+    <path d="M650 240H700V270H730"/>
+    <path d="M1085 90H1125V112"/>
+    <path d="M1085 240H1125V218"/>
+  </g>
+  <g fill="#FF4FB8"><circle cx="650" cy="86" r="3"/><circle cx="650" cy="240" r="3"/></g>
+  <g fill="#47F5D2"><circle cx="730" cy="56" r="3"/><circle cx="730" cy="270" r="3"/></g>
+
+  <g transform="translate(1040 100)" opacity=".55">
+    <rect width="82" height="5" rx="2.5" fill="#47F5D2"/>
+    <rect y="13" width="54" height="5" rx="2.5" fill="#8B6CFF"/>
+    <rect y="26" width="68" height="5" rx="2.5" fill="#FF4FB8"/>
+  </g>
+  <rect x="1" y="1" width="1198" height="358" rx="21" fill="none" stroke="#A6B5D6" stroke-opacity=".22"/>
+</svg>
