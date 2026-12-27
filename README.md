@@ -109,7 +109,7 @@ A Go and HTMX dashboard for the Scribbles ecosystem, bringing jobs, workers, exp
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=go,zig,python,ts,nixos,docker,kubernetes,postgres,raspberrypi,arduino,prometheus,grafana&perline=6&theme=dark" alt="Go, Zig, Python, TypeScript, Linux, Docker, Kubernetes, PostgreSQL, Raspberry Pi, Arduino, Prometheus and Grafana"/>
+<img src="https://skillicons.dev/icons?i=go,zig,python,ts,nix,docker,kubernetes,postgres,raspberrypi,arduino,prometheus,grafana&perline=6&theme=dark" alt="Go, Zig, Python, TypeScript, Linux, Docker, Kubernetes, PostgreSQL, Raspberry Pi, Arduino, Prometheus and Grafana"/>
 
 </div>
 
