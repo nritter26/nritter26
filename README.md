@@ -1,120 +1,162 @@
 <div align="center">
-  <img src="assets/banner.svg" width="100%" alt="Mallard Systems Lab — building below the surface" />
+
+<img src="assets/mallard-systems-banner.webp" alt="Mallard Systems Lab — neon vaporwave field log banner" width="100%"/>
+
+<br/>
+
+[![Explore repositories](https://img.shields.io/badge/EXPLORE_REPOSITORIES-00DDF5?style=for-the-badge&logo=github&logoColor=07111F&labelColor=07111F)](https://github.com/nritter26?tab=repositories)
+[![Follow](https://img.shields.io/badge/FOLLOW-BA35F5?style=for-the-badge&logo=github&logoColor=white&labelColor=07111F)](https://github.com/nritter26)
+
 </div>
-
-<p align="center">
-  <strong>Backend systems. Embedded software. Infrastructure.</strong><br/>
-  <sub>I like working close to the machine — and building the layers that make machines useful.</sub>
-</p>
-
-<p align="center">
-  <a href="https://github.com/nritter26?tab=repositories"><img src="https://img.shields.io/badge/PROJECTS-EXPLORE-47F5D2?style=flat-square&labelColor=11162A&logo=github&logoColor=47F5D2" alt="Explore projects" /></a>
-  <a href="https://github.com/nritter26"><img src="https://img.shields.io/badge/STATUS-IN_THE_LAB-8B6CFF?style=flat-square&labelColor=11162A" alt="Currently in the lab" /></a>
-</p>
 
 ---
 
-## `01` / THE WORKBENCH
+<h2 align="center">01 / OPERATOR PROFILE</h2>
 
-I build software to understand how systems behave in the real world: how workloads move, how memory is used, how hardware is exposed, and what happens when individual components have to work together.
+I'm a backend and systems developer interested in how software works below the surface.
 
-My interests sit across a few connected layers rather than one framework or language.
-
-<div align="center">
-  <img src="assets/system-map.svg" width="100%" alt="A five-layer map from hardware to developer tools" />
-</div>
-
-## `02` / PROJECTS ON THE BENCH
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>Mallard-OS</h3>
-      <sub>EMBEDDED SYSTEMS / OPERATING SYSTEMS</sub>
-      <p>A modular, Go-first embedded OS built with TinyGo. Starting on the ESP32-S3, with a platform-independent design intended to grow across different MCU families.</p>
-      <p><code>Go</code> <code>TinyGo</code> <code>ESP32-S3</code> <code>HAL</code></p>
-      <a href="https://github.com/nritter26/mallard-os">Explore repository ↗</a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>Scribbles Cloud</h3>
-      <sub>BACKEND / COMPUTE ORCHESTRATION</sub>
-      <p>A self-hosted ML job platform coordinating CPU and GPU workers, with scheduling, resource reservations, experiment tracking, and artifact storage.</p>
-      <p><code>Python</code> <code>Go</code> <code>PostgreSQL</code> <code>CUDA</code> <code>MLflow</code></p>
-      <a href="https://github.com/nritter26/scribbles">Explore repository ↗</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>Notch8</h3>
-      <sub>HETEROGENEOUS COMPUTING</sub>
-      <p>An exploration of heterogeneous cloud computing: connecting different classes of machines and accelerators into a usable compute platform.</p>
-      <p><code>Systems</code> <code>Scheduling</code> <code>Compute</code></p>
-      <a href="https://github.com/nritter26/notch8">Explore repository ↗</a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>Scribbles Board</h3>
-      <sub>DEVELOPER TOOLS / OPERATIONS UI</sub>
-      <p>A lightweight control dashboard for the Scribbles ecosystem: jobs, workers, experiments, and artifacts in one place.</p>
-      <p><code>Go</code> <code>HTMX</code> <code>PostgreSQL</code> <code>MLflow</code></p>
-      <a href="https://github.com/nritter26/scribbles-board">Explore repository ↗</a>
-    </td>
-  </tr>
-</table>
-
-## `03` / THE LAB
-
-**Mallard Cloud** is my self-hosted infrastructure lab: a small, AWS-inspired environment for learning by operating real services on real hardware.
-
-The lab is where I experiment with Linux internals, containers, Kubernetes, observability, workload scheduling, GPU workloads, and hardware efficiency. It connects the software I write with the infrastructure it eventually runs on.
-
-<details>
-  <summary><strong>What I explore in the lab</strong></summary>
-  <br/>
-
-  | Layer | Experiments |
-  |:--|:--|
-  | Compute | CPU/GPU workloads, worker placement, resource limits |
-  | Runtime | Linux, processes, cgroups, namespaces, KVM |
-  | Orchestration | Docker, K3s, scheduling, service discovery |
-  | Observability | Prometheus, Grafana, Loki, Alertmanager, Vector |
-  | Storage | PostgreSQL, object storage, persistent volumes |
-</details>
-
-## `04` / TOOLS I REACH FOR
-
-| Area | Tools and technologies |
-|:--|:--|
-| **Systems** | Go · Zig · Linux · TinyGo |
-| **Backend** | Go · Python · FastAPI · TypeScript |
-| **Data** | PostgreSQL · MLflow · object storage |
-| **Infrastructure** | Docker · Kubernetes / K3s · Prometheus · Grafana |
-| **Hardware** | ESP32 · microcontrollers · CPU/GPU compute |
-
-I care more about understanding the trade-offs than collecting tools. The stack changes with the problem.
-
-## `05` / ENGINEERING NOTES
+I build across the stack: backend services, distributed workloads, Linux infrastructure, embedded systems, and low-level tooling. I like understanding the layers underneath an abstraction, measuring how they behave, and turning that understanding into working systems.
 
 ```text
-TRACE THE LAYER BELOW       Don't treat the platform as magic.
-MEASURE THE BOTTLENECK      Performance starts with evidence.
-MAKE FAILURE VISIBLE        Useful systems explain when they break.
-KEEP THE BOUNDARIES CLEAR   Small components should have clear jobs.
-BUILD TO LEARN              Working experiments beat hypothetical ones.
+┌─ MALLARD SYSTEMS LAB ─────────────────────────────────────┐
+│                                                          │
+│  ROLE       Backend & Systems Engineering                │
+│  BASE       Bangkok, Thailand                            │
+│  LANGUAGES  Go · Zig · Python · TypeScript               │
+│  SYSTEMS    Linux · Embedded · Distributed Computing     │
+│  INTERESTS  Kernel internals · Scheduling · Observability│
+│                                                          │
+│  STATUS     Building, measuring, breaking, learning.     │
+│                                                          │
+└──────────────────────────────────────────────────────────┘
 ```
 
-## `06` / GITHUB SIGNAL
+<h2 align="center">02 / CURRENT PROJECTS</h2>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🦆 Mallard-OS
+
+**EMBEDDED SYSTEMS / OPERATING SYSTEMS**
+
+A modular, Go-first embedded OS built with TinyGo. Starting on ESP32-S3, with a hardware abstraction approach intended to make it portable across MCU families.
+
+`Go` `TinyGo` `ESP32-S3` `HAL` `Kernel`
+
+</td>
+<td width="50%" valign="top">
+
+### Scribbles Cloud
+
+**BACKEND / COMPUTE ORCHESTRATION**
+
+A self-hosted ML job platform coordinating CPU and GPU workers, with scheduling, worker lifecycle management, experiment tracking, resource reservations, and artifact storage.
+
+[Repository ↗](https://github.com/nritter26/scribbles)
+
+`Python` `Go` `PostgreSQL` `CUDA` `MLflow`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### Notch8
+
+**HETEROGENEOUS COMPUTING**
+
+An exploration of heterogeneous cloud computing: coordinating different machines and compute resources, and learning how scheduling and hardware capabilities shape workload execution.
+
+[Repository ↗](https://github.com/nritter26/notch8)
+
+`Systems` `Compute` `Scheduling` `Performance`
+
+</td>
+<td width="50%" valign="top">
+
+### ☁️ Mallard Cloud
+
+**HOMELAB / INFRASTRUCTURE**
+
+A self-hosted, AWS-inspired learning environment for Linux internals, containers, Kubernetes, observability, workload scheduling, and hardware efficiency.
+
+`Linux` `K3s` `Docker` `Prometheus` `Grafana`
+
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+
+### Scribbles Board
+
+**DEVELOPER TOOLING / OPERATIONS DASHBOARD**
+
+A Go and HTMX dashboard for the Scribbles ecosystem, bringing jobs, workers, experiments, and artifacts into one operational view.
+
+[Repository ↗](https://github.com/nritter26/scribbles-board)
+
+`Go` `HTMX` `PostgreSQL` `MLflow`
+
+</td>
+</tr>
+</table>
+
+<h2 align="center">03 / TOOLCHAIN</h2>
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=nritter26&show_icons=true&hide_border=true&bg_color=080B16&title_color=47F5D2&text_color=C5CBD8&icon_color=FF4FB8&rank_icon=github" alt="GitHub profile statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nritter26&layout=compact&hide_border=true&bg_color=080B16&title_color=47F5D2&text_color=C5CBD8&langs_count=6" alt="Most used languages" />
+
+<img src="https://skillicons.dev/icons?i=go,zig,python,ts,linux,docker,kubernetes,postgres,raspberrypi,arduino,prometheus,grafana&perline=6&theme=dark" alt="Go, Zig, Python, TypeScript, Linux, Docker, Kubernetes, PostgreSQL, Raspberry Pi, Arduino, Prometheus and Grafana"/>
+
 </div>
 
+| Area | Tools and interests |
+|:--|:--|
+| Backend | Go, Python, TypeScript, HTTP APIs, PostgreSQL |
+| Systems | Zig, Linux, processes, memory, kernel interfaces |
+| Embedded | TinyGo, ESP32, hardware abstraction, MCU development |
+| Infrastructure | Docker, K3s, networking, self-hosting |
+| Observability | Prometheus, Grafana, Loki, metrics and tracing |
+| ML infrastructure | PyTorch, CUDA, MLflow, worker scheduling |
+
+<h2 align="center">04 / ENGINEERING NOTES</h2>
+
+```text
+$ cat /etc/mallard/principles
+
+01  Understand the layer below.
+02  Measure before optimizing.
+03  Make failures observable.
+04  Prefer clear interfaces and modular systems.
+05  Learn by building the real thing.
+06  Keep experimenting.
+
+$ _
+```
+
+<h2 align="center">05 / GITHUB TELEMETRY</h2>
+
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=nritter26&bg_color=080B16&color=C5CBD8&line=8B6CFF&point=47F5D2&area=true&area_color=252044&hide_border=true" width="96%" alt="GitHub contribution activity" />
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=nritter26&show_icons=true&hide_border=true&include_all_commits=true&bg_color=07111F&title_color=00DDF5&text_color=D7E2F0&icon_color=BA35F5" alt="GitHub statistics"/>
+
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nritter26&layout=compact&hide_border=true&bg_color=07111F&title_color=00DDF5&text_color=D7E2F0&langs_count=8" alt="Most used languages"/>
+
+<br/><br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=nritter26&bg_color=07111F&color=00DDF5&line=BA35F5&point=FF35C8&area=true&area_color=30205C&hide_border=true&custom_title=CONTRIBUTION%20SIGNAL" width="96%" alt="GitHub contribution activity graph"/>
+
 </div>
 
 ---
 
 <div align="center">
-  <img src="assets/footer.svg" width="100%" alt="End of field log — stay curious, trace the signal, build the next layer" />
+
+<sub>DUCK CODE. BLAME THE POND. ACT CALM WHILE THE KERNEL IS ON FIRE.</sub>
+
+<br/><br/>
+
+<sub>GO · ZIG · LINUX · PYTHON</sub>
+
 </div>
