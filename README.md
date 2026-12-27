@@ -31,7 +31,7 @@ I build across the stack: backend services, distributed workloads, Linux infrast
 └──────────────────────────────────────────────────────────────┘
 ```
 
-<h2 align="center">02 / CURRENT PROJECTS</h2>
+<h2 align="center">CURRENT PROJECTS</h2>
 
 <table>
 <tr>
@@ -103,7 +103,7 @@ A Go and HTMX dashboard for the Scribbles ecosystem, bringing jobs, workers, exp
 </tr>
 </table>
 
-<h2 align="center">03 / TOOLCHAIN</h2>
+<h2 align="center">TOOLCHAIN</h2>
 
 <div align="center">
 
@@ -120,7 +120,7 @@ A Go and HTMX dashboard for the Scribbles ecosystem, bringing jobs, workers, exp
 | Observability | Prometheus, Grafana, Loki, metrics and tracing |
 | ML infrastructure | PyTorch, CUDA, MLflow, worker scheduling |
 
-<h2 align="center">04 / ENGINEERING NOTES</h2>
+<h2 align="center">ENGINEERING NOTES</h2>
 
 ```text
 $ cat /etc/mallard/principles
@@ -135,7 +135,7 @@ $ cat /etc/mallard/principles
 $ _
 ```
 
-<h2 align="center">05 / GITHUB TELEMETRY</h2>
+<h2 align="center">GITHUB TELEMETRY</h2>
 
 <div align="center">
 
