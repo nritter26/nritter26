@@ -1,99 +1,120 @@
 <div align="center">
-
-<img src="scene.svg" alt="A mallard on a railing watching a neon Arch logo rise over a synthwave lake" width="100%"/>
-
-<h1 align="center">MALLARDED</h1>
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&width=730&center=true&vCenter=true&multiline=true&repeat=true&color=ff2e97&background=1a103300&lines=%22Building+low-latency+systems+and+bare-metal+infrastructure.%22)](https://git.io/typing-svg)
-
-<br/>
-
-<a href="https://github.com/nritter26?tab=repositories">
-  <img src="https://img.shields.io/badge/-📦_Explore_Code-ff2e97?style=for-the-badge&logo=github&logoColor=white&labelColor=1a1033" alt="Explore Code"/>
-</a>
-
-<br/>
-
+  <img src="assets/banner.svg" width="100%" alt="Mallard Systems Lab — building below the surface" />
 </div>
+
+<p align="center">
+  <strong>Backend systems. Embedded software. Infrastructure.</strong><br/>
+  <sub>I like working close to the machine — and building the layers that make machines useful.</sub>
+</p>
+
+<p align="center">
+  <a href="https://github.com/nritter26?tab=repositories"><img src="https://img.shields.io/badge/PROJECTS-EXPLORE-47F5D2?style=flat-square&labelColor=11162A&logo=github&logoColor=47F5D2" alt="Explore projects" /></a>
+  <a href="https://github.com/nritter26"><img src="https://img.shields.io/badge/STATUS-IN_THE_LAB-8B6CFF?style=flat-square&labelColor=11162A" alt="Currently in the lab" /></a>
+</p>
 
 ---
 
-## 🧠 About Me
+## `01` / THE WORKBENCH
 
-```go
-package main
+I build software to understand how systems behave in the real world: how workloads move, how memory is used, how hardware is exposed, and what happens when individual components have to work together.
 
-import "fmt"
+My interests sit across a few connected layers rather than one framework or language.
 
-type Engineer struct {
-	Citizenship       []string
-	Location          string
-	Role              string
-	Specialties       []string
-	CurrentlyBuilding string
-}
+<div align="center">
+  <img src="assets/system-map.svg" width="100%" alt="A five-layer map from hardware to developer tools" />
+</div>
 
-func main() {
-	mallarded := Engineer{
-		Citizenship: []string{"Swiss", "Thai"},
-		Location:    "Bangkok, Thailand",
-		Role:        "Backend & Systems Engineer",
-		Specialties: []string{
-			"Go (Golang) Backend & Distributed Systems",
-			"TypeScript Full-Stack & Event-Driven Architecture",
-			"Python Backend & AI Integrations",
-			"Zig low level escape hatch",
-			"Bare-Metal DevSecOps & Self-Hosting Lab",
-			"Linux Kernel Driver Development"
-		},
-		CurrentlyBuilding: "Mallard-OS Embedded Go first OS built with TinyGo to support MCUs",
-		"Notch8 heterogeneous cloud computing platform"
-	}
+## `02` / PROJECTS ON THE BENCH
 
-	fmt.Printf("%+v\n", mallarded)
-}
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🦆 Mallard-OS</h3>
+      <sub>EMBEDDED SYSTEMS / OPERATING SYSTEMS</sub>
+      <p>A modular, Go-first embedded OS built with TinyGo. Starting on the ESP32-S3, with a platform-independent design intended to grow across different MCU families.</p>
+      <p><code>Go</code> <code>TinyGo</code> <code>ESP32-S3</code> <code>HAL</code></p>
+      <a href="https://github.com/nritter26/mallard-os">Explore repository ↗</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🧪 Scribbles Cloud</h3>
+      <sub>BACKEND / COMPUTE ORCHESTRATION</sub>
+      <p>A self-hosted ML job platform coordinating CPU and GPU workers, with scheduling, resource reservations, experiment tracking, and artifact storage.</p>
+      <p><code>Python</code> <code>Go</code> <code>PostgreSQL</code> <code>CUDA</code> <code>MLflow</code></p>
+      <a href="https://github.com/nritter26/scribbles">Explore repository ↗</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>⚡ Notch8</h3>
+      <sub>HETEROGENEOUS COMPUTING</sub>
+      <p>An exploration of heterogeneous cloud computing: connecting different classes of machines and accelerators into a usable compute platform.</p>
+      <p><code>Systems</code> <code>Scheduling</code> <code>Compute</code></p>
+      <a href="https://github.com/nritter26/notch8">Explore repository ↗</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🖥️ Scribbles Board</h3>
+      <sub>DEVELOPER TOOLS / OPERATIONS UI</sub>
+      <p>A lightweight control dashboard for the Scribbles ecosystem: jobs, workers, experiments, and artifacts in one place.</p>
+      <p><code>Go</code> <code>HTMX</code> <code>PostgreSQL</code> <code>MLflow</code></p>
+      <a href="https://github.com/nritter26/scribbles-board">Explore repository ↗</a>
+    </td>
+  </tr>
+</table>
+
+## `03` / THE LAB
+
+**Mallard Cloud** is my self-hosted infrastructure lab: a small, AWS-inspired environment for learning by operating real services on real hardware.
+
+The lab is where I experiment with Linux internals, containers, Kubernetes, observability, workload scheduling, GPU workloads, and hardware efficiency. It connects the software I write with the infrastructure it eventually runs on.
+
+<details>
+  <summary><strong>What I explore in the lab</strong></summary>
+  <br/>
+
+  | Layer | Experiments |
+  |:--|:--|
+  | Compute | CPU/GPU workloads, worker placement, resource limits |
+  | Runtime | Linux, processes, cgroups, namespaces, KVM |
+  | Orchestration | Docker, K3s, scheduling, service discovery |
+  | Observability | Prometheus, Grafana, Loki, Alertmanager, Vector |
+  | Storage | PostgreSQL, object storage, persistent volumes |
+</details>
+
+## `04` / TOOLS I REACH FOR
+
+| Area | Tools and technologies |
+|:--|:--|
+| **Systems** | Go · Zig · Linux · TinyGo |
+| **Backend** | Go · Python · FastAPI · TypeScript |
+| **Data** | PostgreSQL · MLflow · object storage |
+| **Infrastructure** | Docker · Kubernetes / K3s · Prometheus · Grafana |
+| **Hardware** | ESP32 · microcontrollers · CPU/GPU compute |
+
+I care more about understanding the trade-offs than collecting tools. The stack changes with the problem.
+
+## `05` / ENGINEERING NOTES
+
+```text
+TRACE THE LAYER BELOW       Don't treat the platform as magic.
+MEASURE THE BOTTLENECK      Performance starts with evidence.
+MAKE FAILURE VISIBLE        Useful systems explain when they break.
+KEEP THE BOUNDARIES CLEAR   Small components should have clear jobs.
+BUILD TO LEARN              Working experiments beat hypothetical ones.
 ```
 
----
-
-## 🛠️ Tech Stack
+## `06` / GITHUB SIGNAL
 
 <div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=nritter26&show_icons=true&hide_border=true&bg_color=080B16&title_color=47F5D2&text_color=C5CBD8&icon_color=FF4FB8&rank_icon=github" alt="GitHub profile statistics" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nritter26&layout=compact&hide_border=true&bg_color=080B16&title_color=47F5D2&text_color=C5CBD8&langs_count=6" alt="Most used languages" />
+</div>
 
-<img src="https://skillicons.dev/icons?i=go,ts,py,zig,linux,docker,raspberrypi,gcp,&perline=11&theme=dark" alt="Tech stack"/>
-
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=nritter26&bg_color=080B16&color=C5CBD8&line=8B6CFF&point=47F5D2&area=true&area_color=252044&hide_border=true" width="96%" alt="GitHub contribution activity" />
 </div>
 
 ---
 
-## ⏱️ Coding Activity
-
-<!--START_SECTION:waka-->
-<!--END_SECTION:waka-->
-
----
-
-## 📊 GitHub Stats
-
 <div align="center">
-
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=nritter26&show_icons=true&bg_color=1a1033&title_color=ff2e97&text_color=00fff5&icon_color=f9c80e&ring_color=ff2e97&border_color=ff2e97" alt="GitHub stats"/>
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nritter26&layout=compact&bg_color=1a1033&title_color=ff2e97&text_color=00fff5&border_color=ff2e97" alt="Top languages"/>
-
-<br/>
-
-<img src="https://streak-stats.demolab.com?user=nritter26&background=1a1033&ring=ff2e97&fire=f9c80e&currStreakLabel=00fff5&currStreakNum=ff2e97&sideLabels=00fff5&sideNums=ff2e97&dates=ffffff99&stroke=ff2e9780&border=ff2e97" alt="Streak stats"/>
-
+  <img src="assets/footer.svg" width="100%" alt="End of field log — stay curious, trace the signal, build the next layer" />
 </div>
-
----
-
-## 📈 Contribution Graph
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=nritter26&bg_color=1a1033&color=00fff5&line=ff2e97&point=f9c80e&area=true&area_color=ff2e97&hide_border=true" alt="Contribution graph"/>
-
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff2e97,100:7b2ff7&height=120&section=footer" width="100%" alt=""/>
