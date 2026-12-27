@@ -11,24 +11,24 @@
 
 ---
 
-<h2 align="center">01 / OPERATOR PROFILE</h2>
+<h2 align="center">OPERATOR PROFILE</h2>
 
 I'm a backend and systems developer interested in how software works below the surface.
 
 I build across the stack: backend services, distributed workloads, Linux infrastructure, embedded systems, and low-level tooling. I like understanding the layers underneath an abstraction, measuring how they behave, and turning that understanding into working systems.
 
 ```text
-┌─ MALLARD SYSTEMS LAB ─────────────────────────────────────┐
-│                                                          │
-│  ROLE       Backend & Systems Engineering                │
-│  BASE       Bangkok, Thailand                            │
-│  LANGUAGES  Go · Zig · Python · TypeScript               │
-│  SYSTEMS    Linux · Embedded · Distributed Computing     │
-│  INTERESTS  Kernel internals · Scheduling · Observability│
-│                                                          │
-│  STATUS     Building, measuring, breaking, learning.     │
-│                                                          │
-└──────────────────────────────────────────────────────────┘
+┌─ MALLARD SYSTEMS LAB ────────────────────────────────────────┐
+│                                                              │
+│  ROLE       Backend & Systems Engineering                    │
+│  BASE       Bangkok, Thailand                                │
+│  LANGUAGES  Go · Zig · Python · TypeScript                   │
+│  SYSTEMS    Linux · Embedded · Distributed Computing         │
+│  INTERESTS  Predictability · Machine Learning · Observability│
+│                                                              │
+│  STATUS     Building, measuring, breaking, learning.         │
+│                                                              │
+└──────────────────────────────────────────────────────────────┘
 ```
 
 <h2 align="center">02 / CURRENT PROJECTS</h2>
@@ -37,7 +37,7 @@ I build across the stack: backend services, distributed workloads, Linux infrast
 <tr>
 <td width="50%" valign="top">
 
-### 🦆 Mallard-OS
+### Mallard-OS
 
 **EMBEDDED SYSTEMS / OPERATING SYSTEMS**
 
@@ -52,7 +52,7 @@ A modular, Go-first embedded OS built with TinyGo. Starting on ESP32-S3, with a 
 
 **BACKEND / COMPUTE ORCHESTRATION**
 
-A self-hosted ML job platform coordinating CPU and GPU workers, with scheduling, worker lifecycle management, experiment tracking, resource reservations, and artifact storage.
+A heterogeneous cloud ML job platform coordinating CPU and GPU workers, with scheduling, worker lifecycle management, experiment tracking, resource reservations, and artifact storage.
 
 [Repository ↗](https://github.com/nritter26/scribbles)
 
@@ -76,11 +76,11 @@ An exploration of heterogeneous cloud computing: coordinating different machines
 </td>
 <td width="50%" valign="top">
 
-### ☁️ Mallard Cloud
+### Vantage
 
-**HOMELAB / INFRASTRUCTURE**
+**HARDWARE METRICS**
 
-A self-hosted, AWS-inspired learning environment for Linux internals, containers, Kubernetes, observability, workload scheduling, and hardware efficiency.
+A cross-compilable, zero-allocation Zig telemetry agent that snapshots Linux and Termux/Android system, filesystem, thermal, pressure, and GPU metrics into a single JSON object.
 
 `Linux` `K3s` `Docker` `Prometheus` `Grafana`
 
@@ -107,7 +107,7 @@ A Go and HTMX dashboard for the Scribbles ecosystem, bringing jobs, workers, exp
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=go,zig,python,ts,linux,docker,kubernetes,postgres,raspberrypi,arduino,prometheus,grafana&perline=6&theme=dark" alt="Go, Zig, Python, TypeScript, Linux, Docker, Kubernetes, PostgreSQL, Raspberry Pi, Arduino, Prometheus and Grafana"/>
+<img src="https://skillicons.dev/icons?i=go,zig,python,ts,nixos,docker,kubernetes,postgres,raspberrypi,arduino,prometheus,grafana&perline=6&theme=dark" alt="Go, Zig, Python, TypeScript, Linux, Docker, Kubernetes, PostgreSQL, Raspberry Pi, Arduino, Prometheus and Grafana"/>
 
 </div>
 
