@@ -45,6 +45,8 @@ A modular, Go-first embedded OS built with TinyGo. Starting on ESP32-S3, with a 
 
 `Go` `TinyGo` `ESP32-S3` `HAL` `Kernel`
 
+[Repository ↗](https://github.com/nritter26/mallard-os)
+
 </td>
 <td width="50%" valign="top">
 
