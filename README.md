@@ -41,7 +41,7 @@ I build across the stack: backend services, distributed workloads, Linux infrast
 
 **EMBEDDED SYSTEMS / OPERATING SYSTEMS**
 
-A modular, Go-first embedded OS built with TinyGo. Starting on ESP32-S3, with a hardware abstraction approach intended to make it portable across MCU families.
+A modular, Go-first embedded OS built with TinyGo. It starts on the ESP32-S3, with a hardware abstraction layer designed to make it portable across MCU families, and uses slab-based memory leasing inspired by RAII.
 
 [Repository ↗](https://github.com/nritter26/mallard-os)
 
@@ -65,13 +65,13 @@ A heterogeneous cloud ML job platform coordinating CPU and GPU workers, with sch
 <tr>
 <td width="50%" valign="top">
 
-### Notch8
+### Crucible
 
-**HETEROGENEOUS COMPUTING**
+**LAMBDA CLOUD COMPUTING**
 
-An exploration of heterogeneous cloud computing: coordinating different machines and compute resources, and learning how scheduling and hardware capabilities shape workload execution.
+An experimental compute platform, written from scratch in Go and inspired by AWS Lambda and Batch. It schedules run-and-exit container jobs across multiple machines, matching workloads to hardware capabilities, without Kubernetes.
 
-[Repository ↗](https://github.com/nritter26/notch8)
+[Repository ↗](https://github.com/nritter26/crucible)
 
 `Systems` `Compute` `Scheduling` `Performance`
 
@@ -83,6 +83,8 @@ An exploration of heterogeneous cloud computing: coordinating different machines
 **HARDWARE METRICS**
 
 A cross-compilable, zero-allocation Zig telemetry agent that snapshots Linux and Termux/Android system, filesystem, thermal, pressure, and GPU metrics into a single JSON object.
+
+[Repository ↗](https://github.com/nritter26/vantage)
 
 `Linux` `K3s` `Docker` `Prometheus` `Grafana`
 
